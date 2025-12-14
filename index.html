@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modular Closed-Loop Control System | Capstone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Connect to CSS file -->
+   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkY3Vdqhd6cdO3IuPVVfG7CF3CFt3GpM9AWFiJk5dBwKcC3A+u3cKkWg=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top navigation bar -->
+  <header class="navbar">
+    <div class="logo">ClosedLoop<span>Lab</span></div>
+
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#system">System</a>
+      <a href="#progress">Progress</a>
+      <a href="#team">Team</a>
+    </nav>
+  </header>
+
+  <!-- Hero / first screen -->
+  <section id="hero" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">BS Electronics Engineering Thesis</p>
+      <h1>
+        Modular Closed-Loop<br />
+        Control System for<br />
+        <span class="highlight">Multi-Parametric Testing</span>
+      </h1>
+      <p class="subtitle">
+        A lab-scale system that tests and controls four key parameters:
+        temperature, flow, level, and pressure using Raspberry Pi and
+        embedded sensors.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#progress" class="btn primary">View Project Progress</a>
+        <a href="#system" class="btn ghost">See System Design</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- You can replace this with your own image later -->
+      <div class="sphere">
+        <div class="sphere-inner"></div>
+      </div>
+      <div class="floating-card">
+        <p class="small-label">Live Parameters</p>
+        <ul>
+          <li>Temperature</li>
+          <li>Flow</li>
+          <li>Level</li>
+          <li>Pressure</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="section">
+    <div class="section-header">
+      <h2>Project Overview</h2>
+      <p>Development of Modular Closed-Loop Control Systems for Multi-Parametric Testing</p>
+    </div>
+
+    <div class="two-column">
+      <div>
+        <h3>What is this project?</h3>
+        <p>
+          This capstone aims to build a modular closed-loop control system
+          that can test and regulate four process variables: temperature,
+          flow, level, and pressure. The setup uses sensors and a Raspberry Pi
+          to read values, compare them with setpoints, and adjust the system
+          automatically.
+        </p>
+        <p>
+          The system is designed for the College of Engineering so that
+          students can perform hands-on experiments and see how real control
+          systems work inside the laboratory.
+        </p>
+      </div>
+
+      <div>
+        <h3>Why is it important?</h3>
+        <p>
+          Many studies focus on only one parameter or use expensive
+          industrial setups. This project provides a compact and modular
+          platform that can be used for teaching, research, and future
+          development of advanced control strategies.
+        </p>
+        <ul class="bullet-list">
+          <li>Supports experiments in instrumentation and control</li>
+          <li>Gives students real data for analysis</li>
+          <li>Can be expanded with new sensors and modules</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- System details -->
+  <section id="system" class="section dark-section">
+    <div class="section-header">
+      <h2>System Design</h2>
+      <p>Inputs, process, and expected output of the closed-loop system</p>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card">
+        <h3>Inputs</h3>
+        <p>Hardware, sensors, and setpoints used by the system.</p>
+        <ul>
+          <li>Raspberry Pi 4 / 5</li>
+          <li>Temperature sensors: LM35, PT100 RTD (MAX31865)</li>
+          <li>Flow sensors: FS300A, YF-S201</li>
+          <li>Level sensors: Float sensor, HC-SR04</li>
+          <li>Pressure sensors: DFRobot Gravity, BMP280</li>
+          <li>Desired setpoints for each parameter</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Process</h3>
+        <p>How the experiment and control loop are carried out.</p>
+        <ol>
+          <li>Set objectives and choose a process</li>
+          <li>Design experiment and build modules</li>
+          <li>Gather data from student users</li>
+          <li>Analyze results, deadband, and hysteresis</li>
+          <li>Refine the system using feedback</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h3>Output</h3>
+        <p>The final result of the project.</p>
+        <p>
+          A working modular closed-loop control system that can regulate
+          temperature, flow, level, and pressure and can be used in lab
+          classes for multi-parametric testing and learning.
+        </p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- Progress / timeline -->
+  <section id="progress" class="section dark-section">
+    <div class="section-header">
+      <h2>Project Progress</h2>
+      <p>Quick view of what has been done and what comes next</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item complete">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Concept and Literature Review</h3>
+          <p>
+            Identified research gaps in temperature, flow, level, and
+            pressure control and defined the need for a modular closed-loop
+            system.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item complete">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>System Design and Sensor Selection</h3>
+          <p>
+            Chosen all sensors, Raspberry Pi, and control approach. Created
+            conceptual framework and research methodology.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item active">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Prototype Development</h3>
+          <p>
+            Building hardware modules for each parameter and setting up code
+            for data logging and PID-based control.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Testing with Students and Faculty</h3>
+          <p>
+            Running experiments, collecting feedback, and comparing system
+            performance to industry standards.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Final Analysis and Documentation</h3>
+          <p>
+            Performing statistical analysis, writing the final thesis, and
+            preparing materials for defense and lab usage.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team section -->
+  <section id="team" class="section">
+  <div class="section-header">
+    <h2>Research Team</h2>
+    <p>Rizal Technological University · College of Engineering</p>
+  </div>
+
+  <div class="cards-grid team-grid">
+    <!-- CARD 1 -->
+    <article class="card team-card">
+         <img src="mickaella.jpg" alt="Mickaella Bermudez" class="team-photo" />
+      <div class="team-header">
+        <div>
+          <h3>Mickaella V. Bermudez</h3>
+          <p class="role-badge">Analysis · Researcher</p>
+        </div>
+      </div>
+      <p class="team-bio">
+        Coordinates the team, prepares documentation, and helps design the
+        control experiments and user activities.
+      </p>
+      <div class="team-extra">
+        <p>Interests: instrumentation, control systems, and UI/UX design.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CARD 2 -->
+<article class="card team-card">
+    <img src="reniel.jpg" alt="Reniel Gementiza" class="team-photo" />
+  <div class="team-header">
+    <div>
+      <h3>Reniel M. Gementiza</h3>
+      <p class="role-badge">Leader · Researcher</p>
+    </div>
+  </div>
+  <p class="team-bio">
+    Focuses on data analysis, graphs, and making sense of the deadband and hysteresis results.
+  </p>
+  <div class="team-extra">
+    <p>Enjoys statistics, plotting results, and improving the system.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</article>
+
+
+    <!-- CARD 3 -->
+    <article class="card team-card">
+        <img src="romeo.jpg" alt="Romeo Mojares Jr." class="team-photo" />
+      <div class="team-header">
+        <div>
+          <h3>Romeo L. Mojares Jr.</h3>
+          <p class="role-badge">Hardware · Researcher</p>
+        </div>
+      </div>
+      <p class="team-bio">
+        Leads the wiring and assembly of the modules and assists in sensor
+    integration for temperature, flow, level, and pressure.
+      </p>
+      <div class="team-extra">
+        <p>Enjoys working with tools, wiring, and test instruments.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CARD 4 -->
+    <article class="card team-card">
+        <img src="joshua.jpg" alt="Joshua Negapatan" class="team-photo" />
+      <div class="team-header">
+        <div>
+          <h3>Joshua T. Negapatan</h3>
+          <p class="role-badge">Testing · Researcher</p>
+        </div>
+      </div>
+      <p class="team-bio">
+        Helps in building test procedures, collecting readings, and organizing
+        data from the experiments.
+      </p>
+      <div class="team-extra">
+        <p>Likes data gathering and troubleshooting hardware issues.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CARD 5 -->
+    <article class="card team-card">
+        <img src="reymark.jpg" alt="Reymark Tabigne" class="team-photo" />
+      <div class="team-header">
+        <div>
+          <h3>Reymark R. Tabigne</h3>
+          <p class="role-badge">Control Logic · Researcher</p>
+        </div>
+      </div>
+      <p class="team-bio">
+        Works on control algorithms and Raspberry Pi programming for reading
+        sensors and adjusting actuators.
+      </p>
+      <div class="team-extra">
+        <p>Interested in Python, embedded systems, and automation.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Modular Closed-Loop Control System · Rizal Technological University</p>
+  </footer>
+</body>
+</html>
